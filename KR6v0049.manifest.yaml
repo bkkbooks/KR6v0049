@@ -1,0 +1,90 @@
+canonical_identifier: bkk:krp/KR6v0049/v1
+canonical_location: https://kanripo.org/bkk/KR6v0049/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 三聖御制佛牙贊
+  identifiers:
+    alt_id:
+    - W04n0038
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW04/ZW04n0038.xml
+    old_id: ZW04n0038
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0049_000.yaml, hash: 'sha256:e454da1fc7603e4bd77e5539d13a7242a8d4c14db05c488e0b10ef42909e5cb2'}
+  - {seq: 1, filename: KR6v0049_001.yaml, hash: 'sha256:e8909ef82f2605ea7fcb55b8c82be6015ad63a883803135268df81229efb303a'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0049_000.markers.yaml, hash: 'sha256:c2a9cfc5ea798531ede8062d221bf97c07a0ccbf974b2587bb20dab461019ef0'}
+  - {seq: 1, role: markers, filename: assets/KR6v0049_001.markers.yaml, hash: 'sha256:2bfd24497c171107f6e6829329fc0b603cfc2621d0848f04cab74d55c1ef6782'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6v0049_ZW_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 題解
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0049_ZW_000-mulu-2
+    span:
+    - front
+    - 230
+    - 230
+  label: 錄文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0049_ZW_001-juan-start
+    span:
+    - body
+    - 0
+    - 224
+  label: 三聖御制佛牙贊
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0049_ZW_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 太宗至仁應道神功聖德文武睿烈大明廣孝皇帝頌
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0049_ZW_001-mulu-2
+    span:
+    - body
+    - 77
+    - 77
+  label: 真宗膺符稽古成功讓德文明武定章聖元孝皇帝偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0049_ZW_001-mulu-3
+    span:
+    - body
+    - 126
+    - 126
+  label: 仁宗體天法道極功全德神文聖武睿哲明孝皇帝讚
+  type: mulu
+  level: 1
+hash: sha256:ee3239b9e1fd223285b40dde6200d9a6a9f6d323275ddcb0eb172f2e50140eac
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: ZW

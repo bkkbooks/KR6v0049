@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6v0049/zw/v1/juan/0
+seq: 0
+front:
+  text: 三聖御制佛牙贊整理者陳明光題解三聖御制佛牙贊北宋太宗真宗仁宗所撰贊佛牙詩曾於英宗治平二年年立石時稱三朝御制佛牙贊碑可參見佛祖統記卷四十五根據大足碑刻尾記大足此碑刻轉録自廬山西林乾明寺則可知大足此碑刻實際是北宋三朝御制佛牙贊碑之輾轉復刻甚可珍貴敦煌遺書中藏有仁宗贊佛牙詩題作李相公歎真身文字略有參差可參見斯號該三聖御制佛牙贊位於大方便佛報恩經變龕下部額橫刻碑目三聖御制佛牙贊其中聖字作意為北宋的三個皇帝碑文左右有雙勾豎刻七字對聯一幅作惟有吾師金骨在曾經百煉色長新録文
+  hash: sha256:61bb8594af0f025063e4651746a15eb4ab0e1cf2940a00505bd960906838192a
+  markers:
+  - {type: 其他, offset: 0, content: 題解, id: KR6v0049_ZW_000-mulu-1, level: '1'}
+  - {type: 其他, offset: 230, content: 錄文, id: KR6v0049_ZW_000-mulu-2, level: '1'}
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 三聖御制佛牙贊
+  edition:
+    short: zw
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW04/ZW04n0038.xml
+    old_id: ZW04n0038
+hash: sha256:e454da1fc7603e4bd77e5539d13a7242a8d4c14db05c488e0b10ef42909e5cb2

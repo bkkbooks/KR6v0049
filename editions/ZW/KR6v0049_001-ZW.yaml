@@ -1,0 +1,22 @@
+canonical_identifier: bkk:krp/KR6v0049/zw/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 太宗至仁應道神功聖德文武睿烈大明廣孝皇帝頌功成積劫印文端不是南山得恐難眼睹數重金色潤手擎一片玉光寒煉時百火精神透藏處千年熒彩完定果熏修真秘密正心莫作等閒看真宗膺符稽古成功讓德文明武定章聖元孝皇帝偈西方有聖號迦文接物垂慈世所尊常願進修增妙果庶期饒益在黎元仁宗體天法道極功全德神文聖武睿哲明孝皇帝讚三皇掩質皆歸土五帝潛形已化塵夫子域中誇是聖老君世上亦言真埋軀祇見空遺塚何處將身示後人惟有吾師金骨在曾經百煉色長新三聖御制佛牙頌讚舊刻在廬山西林乾明寺錄文完
+  hash: sha256:2f4bef5656f5d75176fa553e31d25c2e8466fc6105afa3c31abbb51be3523579
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: 三聖御制佛牙贊, id: KR6v0049_ZW_001-juan-start, juan_n: '001', jhead: 三聖御制佛牙贊}
+  - {type: 其他, offset: 0, content: 太宗至仁應道神功聖德文武睿烈大明廣孝皇帝頌, id: KR6v0049_ZW_001-mulu-1, level: '1'}
+  - {type: 其他, offset: 77, content: 真宗膺符稽古成功讓德文明武定章聖元孝皇帝偈, id: KR6v0049_ZW_001-mulu-2, level: '1'}
+  - {type: 其他, offset: 126, content: 仁宗體天法道極功全德神文聖武睿哲明孝皇帝讚, id: KR6v0049_ZW_001-mulu-3, level: '1'}
+metadata:
+  title: 三聖御制佛牙贊
+  edition:
+    short: zw
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW04/ZW04n0038.xml
+    old_id: ZW04n0038
+hash: sha256:758e5f79bd6337bb18773b958fe55fad49704efb5add3fd13f99b34de185ebe0

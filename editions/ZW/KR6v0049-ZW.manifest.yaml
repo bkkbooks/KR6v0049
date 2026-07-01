@@ -1,0 +1,88 @@
+canonical_identifier: bkk:krp/KR6v0049/ZW/v1
+canonical_location: https://kanripo.org/bkk/KR6v0049/ZW/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 三聖御制佛牙贊
+  identifiers:
+    krp: KR6v0049
+    cbeta: ZW04n0038
+    cbeta_old_id: ZW04n0038
+    authorityid: CA0008429
+    json_key: ZW0038
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW04/ZW04n0038.xml
+    old_id: ZW04n0038
+  edition:
+    short: ZW
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0049_000-ZW.yaml, hash: 'sha256:04511fd5a1decfb3f807077c803c9eb1057d597d3249528ccaf526d26c6d54c3'}
+  - {seq: 1, filename: KR6v0049_001-ZW.yaml, hash: 'sha256:758e5f79bd6337bb18773b958fe55fad49704efb5add3fd13f99b34de185ebe0'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0049_000-ZW.markers.yaml, hash: 'sha256:abe72a03868284d9be81cabbdcbdb85911fa5d5c70ab77012fb86e86a4584186'}
+  - {seq: 1, role: markers, filename: assets/KR6v0049_001-ZW.markers.yaml, hash: 'sha256:3c29f40de7f8af0445413e7419d8cf0b936145aafb5d3efa5288bdc5233ce90e'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6v0049_ZW_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 題解
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0049_ZW_000-mulu-2
+    span:
+    - front
+    - 230
+    - 230
+  label: 錄文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0049_ZW_001-juan-start
+    span:
+    - body
+    - 0
+    - 224
+  label: 三聖御制佛牙贊
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0049_ZW_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 太宗至仁應道神功聖德文武睿烈大明廣孝皇帝頌
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0049_ZW_001-mulu-2
+    span:
+    - body
+    - 77
+    - 77
+  label: 真宗膺符稽古成功讓德文明武定章聖元孝皇帝偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0049_ZW_001-mulu-3
+    span:
+    - body
+    - 126
+    - 126
+  label: 仁宗體天法道極功全德神文聖武睿哲明孝皇帝讚
+  type: mulu
+  level: 1
+hash: sha256:8bb7dbe57c715a531abfd441f03010b71d1ebb34fefa5b712b47649072d9980e
