@@ -16,11 +16,11 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR6v0049_000.yaml, hash: 'sha256:e454da1fc7603e4bd77e5539d13a7242a8d4c14db05c488e0b10ef42909e5cb2'}
-  - {seq: 1, filename: KR6v0049_001.yaml, hash: 'sha256:e8909ef82f2605ea7fcb55b8c82be6015ad63a883803135268df81229efb303a'}
+  - {seq: 0, filename: KR6v0049_000.yaml, hash: 'sha256:04511fd5a1decfb3f807077c803c9eb1057d597d3249528ccaf526d26c6d54c3'}
+  - {seq: 1, filename: KR6v0049_001.yaml, hash: 'sha256:758e5f79bd6337bb18773b958fe55fad49704efb5add3fd13f99b34de185ebe0'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0049_000.markers.yaml, hash: 'sha256:c2a9cfc5ea798531ede8062d221bf97c07a0ccbf974b2587bb20dab461019ef0'}
-  - {seq: 1, role: markers, filename: assets/KR6v0049_001.markers.yaml, hash: 'sha256:2bfd24497c171107f6e6829329fc0b603cfc2621d0848f04cab74d55c1ef6782'}
+  - {seq: 0, role: markers, filename: assets/KR6v0049_000.markers.yaml, hash: 'sha256:d4ba05a5225254ad532704a5554f7973fa4ecbaeffcb2a5d1907442557645c0e'}
+  - {seq: 1, role: markers, filename: assets/KR6v0049_001.markers.yaml, hash: 'sha256:c7b10d8fb2a33bf7c944054723551ec7c50cb29183ea64af67ba18dda1c7662e'}
 table_of_contents:
 - ref:
     seq: 0
@@ -82,9 +82,6 @@ table_of_contents:
   label: 仁宗體天法道極功全德神文聖武睿哲明孝皇帝讚
   type: mulu
   level: 1
-hash: sha256:ee3239b9e1fd223285b40dde6200d9a6a9f6d323275ddcb0eb172f2e50140eac
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:5c7df66d7b251e5ebdf3523fdbd6f60b3b3489f9fd942adfddf69250ad3dab51
 editions:
 - short: ZW
