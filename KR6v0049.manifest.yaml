@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0049/v1
 canonical_location: https://kanripo.org/bkk/KR6v0049/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 三聖御制佛牙贊
   identifiers:
@@ -16,11 +16,11 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR6v0049_000.yaml, hash: 'sha256:04511fd5a1decfb3f807077c803c9eb1057d597d3249528ccaf526d26c6d54c3'}
-  - {seq: 1, filename: KR6v0049_001.yaml, hash: 'sha256:758e5f79bd6337bb18773b958fe55fad49704efb5add3fd13f99b34de185ebe0'}
+  - {seq: 0, filename: KR6v0049_000.yaml, hash: 'sha256:e454da1fc7603e4bd77e5539d13a7242a8d4c14db05c488e0b10ef42909e5cb2'}
+  - {seq: 1, filename: KR6v0049_001.yaml, hash: 'sha256:0a8c41dbb6b15329f276199407a258ca579970ea9eca1a29e4e326f70e3d1fda'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0049_000.markers.yaml, hash: 'sha256:d4ba05a5225254ad532704a5554f7973fa4ecbaeffcb2a5d1907442557645c0e'}
-  - {seq: 1, role: markers, filename: assets/KR6v0049_001.markers.yaml, hash: 'sha256:c7b10d8fb2a33bf7c944054723551ec7c50cb29183ea64af67ba18dda1c7662e'}
+  - {seq: 0, role: markers, filename: assets/KR6v0049_000.markers.yaml, hash: 'sha256:e6a941535db44b59bf1fff530112240e4197b53596c9e0256ca93f632a11ba73'}
+  - {seq: 1, role: markers, filename: assets/KR6v0049_001.markers.yaml, hash: 'sha256:d72fd25110d349ad180264b77bd9edd66415eb7a44c0949c225a02f7043a8776'}
 table_of_contents:
 - ref:
     seq: 0
@@ -82,6 +82,9 @@ table_of_contents:
   label: 仁宗體天法道極功全德神文聖武睿哲明孝皇帝讚
   type: mulu
   level: 1
-hash: sha256:5c7df66d7b251e5ebdf3523fdbd6f60b3b3489f9fd942adfddf69250ad3dab51
+hash: sha256:03132713df2f7b061426c3e6e82c0417083cf121b10dd7376a8045409646d3e4
 editions:
 - short: ZW
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

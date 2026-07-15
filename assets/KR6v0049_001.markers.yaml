@@ -22,8 +22,10 @@ markers:
   - {type: punctuation, offset: 63, content: 。, id: KR6v0049_ZW_001-bkkpn9}
   - {type: page-break, offset: 63, content: '', id: KR6v0049_ZW_001-0309a, ed: ZW, 'n': 0309a, source_xml_id: ZW04.0038.0309a}
   - {type: line-break, offset: 63, content: '', id: KR6v0049_ZW_001-0309a01, ed: ZW, 'n': 0309a01}
+  - {type: substitution, offset: 68, original: 秘, replacement: 祕, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20732}}
   - {type: punctuation, offset: 70, content: ，, id: KR6v0049_ZW_001-bkkpn10}
   - {type: punctuation, offset: 70, content: 。, id: KR6v0049_ZW_001-bkkpn11}
+  - {type: substitution, offset: 75, original: 閒, replacement: 間, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16567}}
   - {type: punctuation, offset: 77, content: 。, id: KR6v0049_ZW_001-bkkpn12}
   - {type: xml-element, offset: 77, content: '', id: lgZW04p0308a2401_end, name: lg, role: close, attrs: {type: regular, 'xml:id': lgZW04p0308a2401, style: 'margin-left:0em;text-indent:0em;'}}
   - {type: line-break, offset: 77, content: '', id: KR6v0049_ZW_001-0309a02, ed: ZW, 'n': 0309a02}
@@ -54,6 +56,7 @@ markers:
   - {type: punctuation, offset: 168, content: 。, id: KR6v0049_ZW_001-bkkpn23}
   - {type: punctuation, offset: 175, content: 。, id: KR6v0049_ZW_001-bkkpn24}
   - {type: line-break, offset: 175, content: '', id: KR6v0049_ZW_001-0309a14, ed: ZW, 'n': 0309a14}
+  - {type: substitution, offset: 181, original: 塚, replacement: 冢, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-18268}}
   - {type: punctuation, offset: 182, content: ，, id: KR6v0049_ZW_001-bkkpn25}
   - {type: punctuation, offset: 182, content: 。, id: KR6v0049_ZW_001-bkkpn26}
   - {type: punctuation, offset: 189, content: 。, id: KR6v0049_ZW_001-bkkpn27}
@@ -72,7 +75,8 @@ markers:
   - {type: line-break, offset: 221, content: '', id: KR6v0049_ZW_001-0309a19, ed: ZW, 'n': 0309a19}
   - {type: xml-element, offset: 221, content: '', id: pZW04p0309a1901, name: p, role: open, attrs: {'xml:id': pZW04p0309a1901}}
   - {type: punctuation, offset: 221, content: 〔, id: KR6v0049_ZW_001-bkkpn33}
+  - {type: substitution, offset: 221, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20840}}
   - {type: punctuation, offset: 224, content: 〕, id: KR6v0049_ZW_001-bkkpn34}
   - {type: xml-element, offset: 224, content: '', id: pZW04p0309a1901_end, name: p, role: close, attrs: {'xml:id': pZW04p0309a1901}}
   back: []
-hash: sha256:c7b10d8fb2a33bf7c944054723551ec7c50cb29183ea64af67ba18dda1c7662e
+hash: sha256:d72fd25110d349ad180264b77bd9edd66415eb7a44c0949c225a02f7043a8776
