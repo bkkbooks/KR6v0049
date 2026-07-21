@@ -19,17 +19,17 @@ metadata:
     short: ZW
 assets:
   parts:
-  - {seq: 0, filename: KR6v0049_000-ZW.yaml, hash: 'sha256:04511fd5a1decfb3f807077c803c9eb1057d597d3249528ccaf526d26c6d54c3'}
+  - {seq: 0, filename: KR6v0049_000-ZW.yaml, hash: 'sha256:26b61df860d3c2f57dcb324e30aaefe980255313a47eff3d65983f76bcce26ef'}
   - {seq: 1, filename: KR6v0049_001-ZW.yaml, hash: 'sha256:758e5f79bd6337bb18773b958fe55fad49704efb5add3fd13f99b34de185ebe0'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0049_000-ZW.markers.yaml, hash: 'sha256:abe72a03868284d9be81cabbdcbdb85911fa5d5c70ab77012fb86e86a4584186'}
+  - {seq: 0, role: markers, filename: assets/KR6v0049_000-ZW.markers.yaml, hash: 'sha256:431c6c11f5d75c9074dc4c9f211faf8f458c0201eec9788dd3f150a5b3ebf635'}
   - {seq: 1, role: markers, filename: assets/KR6v0049_001-ZW.markers.yaml, hash: 'sha256:3c29f40de7f8af0445413e7419d8cf0b936145aafb5d3efa5288bdc5233ce90e'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6v0049_ZW_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 題解
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0049_ZW_000-mulu-2
     span:
-    - front
+    - body
     - 230
     - 230
   label: 錄文
@@ -85,4 +85,4 @@ table_of_contents:
   label: 仁宗體天法道極功全德神文聖武睿哲明孝皇帝讚
   type: mulu
   level: 1
-hash: sha256:8bb7dbe57c715a531abfd441f03010b71d1ebb34fefa5b712b47649072d9980e
+hash: sha256:2f822a2e2cec1dc4fc9a1c7a8842797ace58dbfdc138897162ced6601b8105b9

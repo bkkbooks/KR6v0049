@@ -16,17 +16,17 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR6v0049_000.yaml, hash: 'sha256:e454da1fc7603e4bd77e5539d13a7242a8d4c14db05c488e0b10ef42909e5cb2'}
+  - {seq: 0, filename: KR6v0049_000.yaml, hash: 'sha256:d471ba4c71ba3b3e3b85bfa8d6833575c3b882b7fa0a0babbac02a5957118cb6'}
   - {seq: 1, filename: KR6v0049_001.yaml, hash: 'sha256:0a8c41dbb6b15329f276199407a258ca579970ea9eca1a29e4e326f70e3d1fda'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0049_000.markers.yaml, hash: 'sha256:e6a941535db44b59bf1fff530112240e4197b53596c9e0256ca93f632a11ba73'}
+  - {seq: 0, role: markers, filename: assets/KR6v0049_000.markers.yaml, hash: 'sha256:83dac97f56d467754958c8eb586d4b2b9cedc41ba7b83c6351dd8904be7ae8bc'}
   - {seq: 1, role: markers, filename: assets/KR6v0049_001.markers.yaml, hash: 'sha256:d72fd25110d349ad180264b77bd9edd66415eb7a44c0949c225a02f7043a8776'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6v0049_ZW_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 題解
@@ -36,7 +36,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0049_ZW_000-mulu-2
     span:
-    - front
+    - body
     - 230
     - 230
   label: 錄文
@@ -82,7 +82,7 @@ table_of_contents:
   label: 仁宗體天法道極功全德神文聖武睿哲明孝皇帝讚
   type: mulu
   level: 1
-hash: sha256:03132713df2f7b061426c3e6e82c0417083cf121b10dd7376a8045409646d3e4
+hash: sha256:36487f7a51bbbd609acca6a16bb72894d4175f077adb5af4a135faff3bf9af30
 editions:
 - short: ZW
 mappings:
